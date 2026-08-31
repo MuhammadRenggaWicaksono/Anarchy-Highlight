@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "anarchy_highlight",
+  "version": "${version}",
+  "name": "Anarchy Highlight",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/anarchy_highlight/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.anarchy_highlight.client.Anarchy_highlightDataGenerator"
+    ],
+    "client": [
+      "com.anarchy_highlight.client.HighlightClient"
+    ],
+    "main": [
+      "com.anarchy_highlight.Anarchy_highlight"
+    ]
+  },
+  "mixins": [
+    "anarchy_highlight.mixins.json",
+    {
+      "config": "anarchy_highlight.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
